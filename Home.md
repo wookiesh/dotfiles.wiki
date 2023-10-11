@@ -27,3 +27,12 @@ config add -u
 config commit -m "details"
 config push
 ```
+
+## Submodules
+
+To add dependencies, you can use git submodules like this:
+
+```shell
+config submodule add https://github.com/zsh-users/zsh-syntax-highlighting .config/zsh/plugins/zsh-syntax
+-highlighting
+```
