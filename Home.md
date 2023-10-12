@@ -7,7 +7,8 @@ Some inspiration (more than that...):
 And for a quick copy paste:
 
 ```shell
-DOTFILES="$HOME/.dotfiles"
+export DOTFILES="$HOME/.dotfiles"
+export DTF_REPO="https://github.com/wookiesh/dotfiles.git"
 
 dtf () {
   git --git-dir="$DOTFILES" --work-tree="$HOME" "$@"
