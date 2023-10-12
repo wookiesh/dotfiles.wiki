@@ -25,12 +25,12 @@ dtfnew () {
 }
 
 dtfrestore () {
-  git clone --bare $1 $DOTFILES
+  git clone --bare --depth 1 --recurse-submodules --shallow-submodules $1 $DOTFILES
   dtf config --local status.showUntrackedFiles no
   dtf checkout -f || echo -e 'Deal with conflicting files, then run (possibly with -f flag if you are OK with overwriting)\ndtf checkout'
   dtf submodule update --init 
 }
 
 dtfrestore $DTF_REPO
-chsh --shell
+chsh --shell $(which zsh)
 ```
