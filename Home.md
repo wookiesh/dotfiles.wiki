@@ -1,3 +1,5 @@
+https://www.bowmanjd.com/dotfiles/dotfiles-2-bare-repo/
+
 # [Define GIT Bare Repository](https://github.com/raven2cz/dotfiles/#define-git-bare-repository)
 This dotfiles project is defined as git bare repository. You can ensure your dotfiles by similar way. See the usage concept. In this case, the git bare repository is cloned to the $HOME/.dotfiles and the existing files which are already included in the bare are moved to the $HOME/.config-backup directory. After this, all config files are checked out to the correct places in your $HOME directory and synced with this repo.
 
