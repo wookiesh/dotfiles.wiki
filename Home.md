@@ -24,6 +24,10 @@ dtfnew () {
   echo "dtf push -u origin base"
 }
 
+dtfupdate () {
+  dtf pull --recurse-submodules
+}
+
 dtfrestore () {
   git clone --bare --depth 1 --recurse-submodules --shallow-submodules $1 $DOTFILES
   dtf config --local status.showUntrackedFiles no
